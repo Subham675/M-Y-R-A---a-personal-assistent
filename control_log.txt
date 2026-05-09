@@ -1,0 +1,648 @@
+2026-04-28 23:45:19.437931: Controller auto-activated.
+2026-04-28 23:45:19.860193: Typed text: ChatGPT
+2026-04-28 23:45:21.872637: Controller auto-deactivated.
+2026-04-28 23:45:26.751615: Controller auto-activated.
+2026-04-28 23:45:27.179028: Typed text: ChatGPT
+2026-04-28 23:45:29.180475: Controller auto-deactivated.
+2026-04-28 23:46:14.256739: Controller auto-activated.
+2026-04-28 23:46:14.677510: Typed text: ChatGPT
+2026-04-28 23:46:16.679413: Controller auto-deactivated.
+2026-04-28 23:47:26.665111: Controller auto-activated.
+2026-04-28 23:47:26.880070: Pressed key: enter
+2026-04-28 23:47:28.881102: Controller auto-deactivated.
+2026-04-28 23:51:18.433530: Controller auto-activated.
+2026-04-28 23:51:18.851233: Typed text: chatgpt
+2026-04-28 23:51:20.857855: Controller auto-deactivated.
+2026-04-28 23:52:48.039686: Controller auto-activated.
+2026-04-28 23:52:48.446669: Typed text: chatgpt
+2026-04-28 23:52:50.452188: Controller auto-deactivated.
+2026-04-28 23:52:50.917888: Controller auto-activated.
+2026-04-28 23:52:51.121891: Pressed key: enter
+2026-04-28 23:52:53.125825: Controller auto-deactivated.
+2026-04-28 23:53:41.635248: Controller auto-activated.
+2026-04-28 23:53:41.851305: Mouse clicked: left
+2026-04-28 23:53:43.858311: Controller auto-deactivated.
+2026-04-28 23:53:44.365962: Controller auto-activated.
+2026-04-28 23:53:44.521687: Typed text: MD5
+2026-04-28 23:53:46.537983: Controller auto-deactivated.
+2026-04-28 23:53:47.060437: Controller auto-activated.
+2026-04-28 23:53:47.264781: Pressed key: enter
+2026-04-28 23:53:49.266070: Controller auto-deactivated.
+2026-04-28 23:54:24.280770: Controller auto-activated.
+2026-04-28 23:54:24.464301: Typed text: MD5
+2026-04-28 23:54:26.466423: Controller auto-deactivated.
+2026-04-28 23:55:56.381335: Controller auto-activated.
+2026-04-28 23:55:56.811733: Typed text: chatgpt
+2026-04-28 23:55:58.821791: Controller auto-deactivated.
+2026-04-28 23:55:59.337817: Controller auto-activated.
+2026-04-28 23:55:59.543143: Pressed key: enter
+2026-04-28 23:56:01.554849: Controller auto-deactivated.
+2026-04-28 23:56:02.130045: Controller auto-activated.
+2026-04-28 23:56:02.314669: Typed text: MD5
+2026-04-28 23:56:04.318638: Controller auto-deactivated.
+2026-04-28 23:56:14.754415: Controller auto-activated.
+2026-04-28 23:56:14.922654: Typed text: MD5
+2026-04-28 23:56:16.932106: Controller auto-deactivated.
+2026-04-28 23:56:17.613841: Controller auto-activated.
+2026-04-28 23:56:17.819649: Pressed key: enter
+2026-04-28 23:56:19.821990: Controller auto-deactivated.
+2026-04-28 23:56:39.100114: Controller auto-activated.
+2026-04-28 23:56:39.500449: Typed text: chatgpt
+2026-04-28 23:56:41.508636: Controller auto-deactivated.
+2026-04-28 23:56:42.006597: Controller auto-activated.
+2026-04-28 23:56:42.213222: Pressed key: enter
+2026-04-28 23:56:44.222115: Controller auto-deactivated.
+2026-04-28 23:56:44.733581: Controller auto-activated.
+2026-04-28 23:56:45.339788: Typed text: what is MD5
+2026-04-28 23:56:47.344000: Controller auto-deactivated.
+2026-04-28 23:56:48.043798: Controller auto-activated.
+2026-04-28 23:56:48.259306: Pressed key: enter
+2026-04-28 23:56:50.264257: Controller auto-deactivated.
+2026-04-29 00:03:55.652901: Controller auto-activated.
+2026-04-29 00:03:56.063572: Typed text: chatgpt
+2026-04-29 00:03:58.066444: Controller auto-deactivated.
+2026-04-29 00:03:58.505482: Controller auto-activated.
+2026-04-29 00:03:58.709109: Pressed key: enter
+2026-04-29 00:04:00.718952: Controller auto-deactivated.
+2026-04-29 00:04:01.258438: Controller auto-activated.
+2026-04-29 00:04:03.850439: Typed text: difference between frame relay atm and x.25
+2026-04-29 00:04:05.851903: Controller auto-deactivated.
+2026-04-29 00:04:06.324388: Controller auto-activated.
+2026-04-29 00:04:06.532924: Pressed key: enter
+2026-04-29 00:04:08.542847: Controller auto-deactivated.
+2026-04-29 00:45:57.807899: Controller auto-activated.
+2026-04-29 00:45:58.016880: Mouse clicked: left
+2026-04-29 00:46:00.018271: Controller auto-deactivated.
+2026-04-29 00:46:01.597135: Controller auto-activated.
+2026-04-29 00:46:02.077595: Typed text: chat gpt
+2026-04-29 00:46:04.079927: Controller auto-deactivated.
+2026-04-29 00:46:05.939305: Controller auto-activated.
+2026-04-29 00:46:06.141153: Pressed key: Enter
+2026-04-29 00:46:08.142685: Controller auto-deactivated.
+2026-04-29 00:47:26.424852: Controller auto-activated.
+2026-04-29 00:47:26.628861: Mouse clicked: left
+2026-04-29 00:47:28.638791: Controller auto-deactivated.
+2026-04-29 00:47:29.398704: Controller auto-activated.
+2026-04-29 00:47:30.538731: Typed text: what is frame delay
+2026-04-29 00:47:32.539824: Controller auto-deactivated.
+2026-04-29 00:47:33.368108: Controller auto-activated.
+2026-04-29 00:47:33.579123: Pressed key: Enter
+2026-04-29 00:47:35.589322: Controller auto-deactivated.
+2026-04-29 10:26:59.135318: Controller auto-activated.
+2026-04-29 10:26:59.430327: Typed text: cloud
+2026-04-29 10:27:01.438506: Controller auto-deactivated.
+2026-04-29 10:27:02.501959: Controller auto-activated.
+2026-04-29 10:27:02.707534: Pressed key: enter
+2026-04-29 10:27:04.709288: Controller auto-deactivated.
+2026-04-29 10:27:45.551895: Controller auto-activated.
+2026-04-29 10:27:45.830038: Typed text: cloud
+2026-04-29 10:27:47.837561: Controller auto-deactivated.
+2026-04-29 10:27:48.636419: Controller auto-activated.
+2026-04-29 10:27:48.840697: Pressed key: enter
+2026-04-29 10:27:50.843331: Controller auto-deactivated.
+2026-04-29 11:53:03.941156: Controller auto-activated.
+2026-04-29 11:53:14.595185: Typed text: The issue is a PERMISSION_DENIED error. My current configuration lacks the necessary permissions to utilize the Custom Search JSON API, which is required for that specific search.
+2026-04-29 11:53:16.598488: Controller auto-deactivated.
+2026-04-29 12:04:31.668750: Controller auto-activated.
+2026-04-29 12:04:34.426129: Typed text: Permission denied (403) for Google Search API.
+2026-04-29 12:04:36.431302: Controller auto-deactivated.
+2026-04-29 12:30:49.232207: Controller auto-activated.
+2026-04-29 12:30:49.986140: Typed text: Google search
+2026-04-29 12:30:51.987021: Controller auto-deactivated.
+2026-04-29 12:30:52.590374: Controller auto-activated.
+2026-04-29 12:30:52.803331: Pressed key: Enter
+2026-04-29 12:30:54.805931: Controller auto-deactivated.
+2026-04-29 12:32:16.508958: Controller auto-activated.
+2026-04-29 12:32:16.967409: Typed text: Chat GPT
+2026-04-29 12:32:18.980576: Controller auto-deactivated.
+2026-04-29 12:32:19.811678: Controller auto-activated.
+2026-04-29 12:32:20.019868: Pressed key: Enter
+2026-04-29 12:32:22.032281: Controller auto-deactivated.
+2026-04-29 12:33:14.471258: Controller auto-activated.
+2026-04-29 12:33:14.930060: Typed text: Chat GPT
+2026-04-29 12:33:16.936755: Controller auto-deactivated.
+2026-04-29 12:33:17.566156: Controller auto-activated.
+2026-04-29 12:33:17.781557: Pressed key: Enter
+2026-04-29 12:33:19.784460: Controller auto-deactivated.
+2026-04-29 15:27:32.601522: Controller auto-activated.
+2026-04-29 15:27:43.968621: Typed text: Problem Encountered: Permission Denied error with the Google Search protocol while attempting to search and play 'one buttal barsat' on YouTube. Direct search functionality is currently restricted.
+2026-04-29 15:27:45.973873: Controller auto-deactivated.
+2026-04-29 15:32:56.628227: Controller auto-activated.
+2026-04-29 15:33:00.661169: Typed text: Search Protocol Issue: Permission Denied for Custom Search JSON API.
+2026-04-29 15:33:02.662753: Controller auto-deactivated.
+2026-04-29 15:38:54.393548: Controller auto-activated.
+2026-04-29 15:38:56.402584: Controller auto-deactivated.
+2026-04-29 15:38:59.578368: Controller auto-activated.
+2026-04-29 15:39:04.561775: Typed text: System Issue: 403 - This project does not have the access to Custom Search JSON API.
+2026-04-29 15:39:06.563151: Controller auto-deactivated.
+2026-04-29 15:49:22.361437: Controller auto-activated.
+2026-04-29 15:49:24.365595: Controller auto-deactivated.
+2026-04-29 15:49:26.226444: Controller auto-activated.
+2026-04-29 15:49:26.989042: Typed text: Google stitch
+2026-04-29 15:49:29.000200: Controller auto-deactivated.
+2026-04-29 15:50:44.248029: Controller auto-activated.
+2026-04-29 15:50:44.713141: Typed text: chat gpt
+2026-04-29 15:50:46.715267: Controller auto-deactivated.
+2026-04-29 15:50:47.858695: Controller auto-activated.
+2026-04-29 15:50:48.064937: Pressed key: enter
+2026-04-29 15:50:50.066529: Controller auto-deactivated.
+2026-04-29 19:18:13.191629: Controller auto-activated.
+2026-04-29 19:18:13.432654: Typed text: Ball
+2026-04-29 19:18:15.433480: Controller auto-deactivated.
+2026-04-29 19:18:33.373356: Controller auto-activated.
+2026-04-29 19:18:33.785373: Typed text: my name
+2026-04-29 19:18:35.790681: Controller auto-deactivated.
+2026-04-29 19:19:03.316718: Controller auto-activated.
+2026-04-29 19:19:05.328816: Controller auto-deactivated.
+2026-04-30 09:37:52.449851: Controller auto-activated.
+2026-04-30 09:38:15.455335: Typed text: Limitations in sending WhatsApp messages:
+
+I can open the WhatsApp application and initiate the process to send a message to a specified contact. However, direct submission of the message is restricted due to platform protocols and security measures. Manual steps such as searching for the contact ('animator') and confirming the send action are required on the desktop interface.
+2026-04-30 09:38:17.463301: Controller auto-deactivated.
+2026-04-30 09:43:54.541096: Controller auto-activated.
+2026-04-30 09:43:54.759457: Pressed key: enter
+2026-04-30 09:43:56.763682: Controller auto-deactivated.
+2026-04-30 18:14:42.541529: Controller auto-activated.
+2026-04-30 18:14:42.761014: Mouse clicked: left
+2026-04-30 18:14:44.762257: Controller auto-deactivated.
+2026-04-30 18:14:48.499005: Controller auto-activated.
+2026-04-30 18:14:49.735968: Typed text: anti gravity download
+2026-04-30 18:14:51.736668: Controller auto-deactivated.
+2026-04-30 18:14:53.814699: Controller auto-activated.
+2026-04-30 18:14:54.016298: Pressed key: Enter
+2026-04-30 18:14:56.031489: Controller auto-deactivated.
+2026-04-30 18:15:18.150201: Controller auto-activated.
+2026-04-30 18:15:19.385267: Typed text: download anti gravity
+2026-04-30 18:15:21.393111: Controller auto-deactivated.
+2026-04-30 18:18:05.357075: Controller auto-activated.
+2026-04-30 18:18:07.365007: Controller auto-deactivated.
+2026-04-30 18:18:08.578036: Controller auto-activated.
+2026-04-30 18:18:10.585428: Controller auto-deactivated.
+2026-04-30 18:21:55.219633: Controller auto-activated.
+2026-04-30 18:22:08.517533: Typed text: Problem: I am unable to directly check downloads within specific browsers like Firefox due to sandbox environment constraints and protocol limitations, which restrict direct interaction with application-specific functions.
+2026-04-30 18:22:10.523731: Controller auto-deactivated.
+2026-04-30 19:16:46.528563: Controller auto-activated.
+2026-04-30 19:16:46.919964: Typed text: chatgpt
+2026-04-30 19:16:48.936202: Controller auto-deactivated.
+2026-04-30 19:16:49.585611: Controller auto-activated.
+2026-04-30 19:16:49.796669: Pressed key: Enter
+2026-04-30 19:16:51.803330: Controller auto-deactivated.
+2026-04-30 19:20:23.209575: Controller auto-activated.
+2026-04-30 19:20:23.412608: Pressed key: Win
+2026-04-30 19:20:25.418016: Controller auto-deactivated.
+2026-04-30 20:06:40.128444: Controller auto-activated.
+2026-04-30 20:06:40.432753: Volume control: mute
+2026-04-30 20:06:42.437751: Controller auto-deactivated.
+2026-05-01 08:42:39.969527: Controller auto-activated.
+2026-05-01 08:42:41.982915: Controller auto-deactivated.
+2026-05-02 13:40:28.844881: Controller auto-activated.
+2026-05-02 13:40:39.414394: Typed text: Limitation: Automatic search for a name in WhatsApp is manual. The current protocol requires both a contact name and a message parameter to use the send_whatsapp_by_name tool.
+2026-05-02 13:40:41.416441: Controller auto-deactivated.
+2026-05-02 13:41:31.705979: Controller auto-activated.
+2026-05-02 13:41:42.161826: Typed text: Limitation: Automatic search for a name in WhatsApp is manual. The current protocol requires both a contact name and a message parameter to use the send_whatsapp_by_name tool.
+2026-05-02 13:41:44.175383: Controller auto-deactivated.
+2026-05-02 13:59:05.512088: Controller auto-activated.
+2026-05-02 13:59:10.063528: Controller auto-activated.
+2026-05-02 13:59:13.993731: Typed text: Issue faced: Limitations in searching for contacts directly within the WhatsApp web interface due to current protocol and security compliance.
+2026-05-02 13:59:16.002262: Controller auto-deactivated.
+2026-05-02 13:59:23.523857: Typed text: Operational constraints include limitations in direct searching within certain web interfaces due to security protocols and dynamic content handling requirements. Manual input is often necessary for specific contact searches.
+2026-05-02 13:59:25.530566: Controller auto-deactivated.
+2026-05-02 21:13:46.286011: Controller auto-activated.
+2026-05-02 21:14:20.770060: Typed text: Rohit Sharma, often referred to as "Hitman," is a prominent Indian cricketer and the current captain of the Indian national team. A formidable right-handed opening batsman, he is widely regarded as one of the greatest limited-overs players of all time. Known for his elegant stroke play, impeccable timing, and ability to score massive centuries, Rohit holds numerous records, including being the only player to have scored three double centuries in One Day Internationals. His leadership has also been instrumental in the success of the Mumbai Indians in the Indian Premier League.
+2026-05-02 21:14:22.775784: Controller auto-deactivated.
+2026-05-02 21:14:51.481506: Controller auto-activated.
+2026-05-02 21:15:08.606682: Typed text: His composure under pressure and consistent performance across formats make him a pivotal figure in modern cricket. Beyond his batting prowess, Rohit's strategic acumen as a captain has earned him widespread acclaim, solidifying his legacy as one of India's most influential cricketers.
+2026-05-02 21:15:10.610538: Controller auto-deactivated.
+2026-05-02 21:15:43.703257: Controller auto-activated.
+2026-05-02 21:15:47.389447: Typed text: He was born on 30 April 1987, in Bansod, Nagpur, Maharashtra.
+2026-05-02 21:15:49.391035: Controller auto-deactivated.
+2026-05-02 21:16:20.802921: Controller auto-activated.
+2026-05-02 21:16:21.117403: Pressed hotkey: ctrl + a
+2026-05-02 21:16:23.135387: Controller auto-deactivated.
+2026-05-02 21:16:23.971649: Controller auto-activated.
+2026-05-02 21:16:24.182877: Pressed key: backspace
+2026-05-02 21:16:26.187524: Controller auto-deactivated.
+2026-05-02 21:16:29.007187: Controller auto-activated.
+2026-05-02 21:16:31.010483: Controller auto-deactivated.
+2026-05-02 21:18:31.119239: Controller auto-activated.
+2026-05-02 21:18:45.788316: Typed text: Encountered an internal error while attempting to execute the 'close' command for Notepad. Standard application closing protocols were ineffective. Subsequent attempts using 'alt + f4' hotkey commands also failed to close the application window.
+2026-05-02 21:18:47.789602: Controller auto-deactivated.
+2026-05-02 21:19:49.710816: Controller auto-activated.
+2026-05-02 21:19:50.016169: Pressed hotkey: ctrl + a
+2026-05-02 21:19:52.017084: Controller auto-deactivated.
+2026-05-02 21:19:58.084233: Controller auto-activated.
+2026-05-02 21:19:58.388413: Pressed hotkey: ctrl + l
+2026-05-02 21:20:00.389702: Controller auto-deactivated.
+2026-05-02 21:20:10.396576: Controller auto-activated.
+2026-05-02 21:20:10.753857: Typed text: Claude
+2026-05-02 21:20:12.761218: Controller auto-deactivated.
+2026-05-02 21:20:14.253030: Controller auto-activated.
+2026-05-02 21:20:14.455806: Pressed key: enter
+2026-05-02 21:20:16.464347: Controller auto-deactivated.
+2026-05-02 21:21:03.744683: Controller auto-activated.
+2026-05-02 21:21:03.953813: Mouse clicked: left
+2026-05-02 21:21:05.960015: Controller auto-deactivated.
+2026-05-02 22:48:18.950312: Controller auto-activated.
+2026-05-02 22:48:20.963534: Controller auto-deactivated.
+2026-05-02 22:48:23.254193: Controller auto-activated.
+2026-05-02 22:48:23.713065: Typed text: timeless
+2026-05-02 22:48:25.748214: Controller auto-deactivated.
+2026-05-02 22:48:27.153657: Controller auto-activated.
+2026-05-02 22:48:27.367780: Pressed key: ENTER
+2026-05-02 22:48:29.370036: Controller auto-deactivated.
+2026-05-02 22:49:05.088855: Controller auto-activated.
+2026-05-02 22:49:32.993598: Controller auto-activated.
+2026-05-02 22:49:34.961729: Typed text: wrote your issue you have to face
+2026-05-02 22:49:36.970495: Controller auto-deactivated.
+2026-05-02 22:50:26.028314: Controller auto-activated.
+2026-05-02 22:50:27.272170: Typed text: Roti aur issue ho gaya
+2026-05-02 22:50:29.272986: Controller auto-deactivated.
+2026-05-02 22:50:52.141525: Controller auto-activated.
+2026-05-02 22:50:54.753370: Typed text: your issue you have to face to search YouTube
+2026-05-02 22:50:56.764635: Controller auto-deactivated.
+2026-05-02 22:51:49.698677: Controller auto-activated.
+2026-05-02 22:51:52.029497: Typed text: your issue to have a search the protocol
+2026-05-02 22:51:54.030921: Controller auto-deactivated.
+2026-05-02 22:52:17.087396: Controller auto-activated.
+2026-05-02 22:52:20.559304: Typed text: your issue you have to face to not open the search protocol
+2026-05-02 22:52:22.563616: Controller auto-deactivated.
+2026-05-02 22:53:34.959710: Controller auto-activated.
+2026-05-02 22:53:37.218642: Typed text: your issue you have to face right now
+2026-05-02 22:53:39.223811: Controller auto-deactivated.
+2026-05-02 22:54:36.975140: Controller auto-activated.
+2026-05-02 22:54:37.454729: Typed text: timeless
+2026-05-02 22:54:39.471699: Controller auto-deactivated.
+2026-05-02 22:54:41.368217: Controller auto-activated.
+2026-05-02 22:54:41.573710: Pressed key: Enter
+2026-05-02 22:54:43.582429: Controller auto-deactivated.
+2026-05-04 00:05:23.169756: Controller auto-activated.
+2026-05-04 00:05:25.176142: Controller auto-deactivated.
+2026-05-04 00:05:27.278435: Controller auto-activated.
+2026-05-04 00:05:27.583252: Pressed hotkey: Ctrl + n
+2026-05-04 00:05:29.589575: Controller auto-deactivated.
+2026-05-04 00:05:32.380358: Controller auto-activated.
+2026-05-04 00:05:32.685622: Pressed hotkey: Ctrl + s
+2026-05-04 00:05:34.691628: Controller auto-deactivated.
+2026-05-04 00:05:36.944380: Controller auto-activated.
+2026-05-04 00:05:37.650960: Typed text: factorial.py
+2026-05-04 00:05:39.666611: Controller auto-deactivated.
+2026-05-04 00:05:41.259246: Controller auto-activated.
+2026-05-04 00:05:41.465106: Pressed key: Enter
+2026-05-04 00:05:43.470801: Controller auto-deactivated.
+2026-05-04 00:05:45.515097: Controller auto-activated.
+2026-05-04 00:05:54.027951: Typed text: def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+num = 5
+print(f"The factorial of {num} is {factorial(num)}")
+2026-05-04 00:05:56.030836: Controller auto-deactivated.
+2026-05-04 00:06:31.468671: Controller auto-activated.
+2026-05-04 00:06:33.483896: Controller auto-deactivated.
+2026-05-04 00:06:35.089642: Controller auto-activated.
+2026-05-04 00:06:37.091506: Controller auto-deactivated.
+2026-05-04 00:06:39.548779: Controller auto-activated.
+2026-05-04 00:06:41.562668: Controller auto-deactivated.
+2026-05-04 00:06:43.907878: Controller auto-activated.
+2026-05-04 00:06:45.922845: Controller auto-deactivated.
+2026-05-04 00:06:49.074193: Controller auto-activated.
+2026-05-04 00:06:49.387202: Pressed hotkey: Ctrl + Shift + p
+2026-05-04 00:06:51.391472: Controller auto-deactivated.
+2026-05-04 00:06:53.385834: Controller auto-activated.
+2026-05-04 00:06:54.479713: Typed text: Create New Terminal
+2026-05-04 00:06:56.490923: Controller auto-deactivated.
+2026-05-04 00:06:57.198748: Controller auto-activated.
+2026-05-04 00:06:57.403413: Pressed key: Enter
+2026-05-04 00:06:59.405281: Controller auto-deactivated.
+2026-05-04 00:07:01.419198: Controller auto-activated.
+2026-05-04 00:07:02.499678: Typed text: python factorial.py
+2026-05-04 00:07:04.514249: Controller auto-deactivated.
+2026-05-04 00:07:05.730699: Controller auto-activated.
+2026-05-04 00:07:05.940818: Pressed key: Enter
+2026-05-04 00:07:07.941797: Controller auto-deactivated.
+2026-05-04 00:07:53.752458: Controller auto-activated.
+2026-05-04 00:07:55.762583: Controller auto-deactivated.
+2026-05-04 00:09:52.811529: Controller auto-activated.
+2026-05-04 00:09:53.117980: Pressed hotkey: Ctrl + n
+2026-05-04 00:09:55.121415: Controller auto-deactivated.
+2026-05-04 00:09:56.060007: Controller auto-activated.
+2026-05-04 00:09:56.368233: Pressed hotkey: Ctrl + s
+2026-05-04 00:09:58.377667: Controller auto-deactivated.
+2026-05-04 00:09:59.028633: Controller auto-activated.
+2026-05-04 00:09:59.475563: Typed text: hello.py
+2026-05-04 00:10:01.489131: Controller auto-deactivated.
+2026-05-04 00:10:02.763083: Controller auto-activated.
+2026-05-04 00:10:02.967663: Pressed key: Enter
+2026-05-04 00:10:04.978982: Controller auto-deactivated.
+2026-05-04 00:10:05.913653: Controller auto-activated.
+2026-05-04 00:10:08.900302: Typed text: print("Hello, Myra! The code is running correctly.")
+2026-05-04 00:10:10.919949: Controller auto-deactivated.
+2026-05-04 00:11:07.474249: Controller auto-activated.
+2026-05-04 00:11:07.783416: Pressed hotkey: Ctrl + Shift + p
+2026-05-04 00:11:09.787202: Controller auto-deactivated.
+2026-05-04 00:11:10.484346: Controller auto-activated.
+2026-05-04 00:11:11.559856: Typed text: Create New Terminal
+2026-05-04 00:11:13.562722: Controller auto-deactivated.
+2026-05-04 00:11:14.218802: Controller auto-activated.
+2026-05-04 00:11:14.425791: Pressed key: Enter
+2026-05-04 00:11:16.435131: Controller auto-deactivated.
+2026-05-04 00:11:17.350589: Controller auto-activated.
+2026-05-04 00:11:18.194723: Typed text: python hello.py
+2026-05-04 00:11:20.197729: Controller auto-deactivated.
+2026-05-04 00:11:20.833607: Controller auto-activated.
+2026-05-04 00:11:21.040415: Pressed key: Enter
+2026-05-04 00:11:23.041801: Controller auto-deactivated.
+2026-05-04 00:13:07.732539: Controller auto-activated.
+2026-05-04 00:13:08.041140: Pressed hotkey: Ctrl + n
+2026-05-04 00:13:10.043840: Controller auto-deactivated.
+2026-05-04 00:13:10.788628: Controller auto-activated.
+2026-05-04 00:13:11.094052: Pressed hotkey: Ctrl + s
+2026-05-04 00:13:13.100265: Controller auto-deactivated.
+2026-05-04 00:13:13.780430: Controller auto-activated.
+2026-05-04 00:13:14.440722: Typed text: fibonacci.py
+2026-05-04 00:13:16.442275: Controller auto-deactivated.
+2026-05-04 00:13:17.161823: Controller auto-activated.
+2026-05-04 00:13:17.371630: Pressed key: Enter
+2026-05-04 00:13:19.374039: Controller auto-deactivated.
+2026-05-04 00:13:21.333258: Controller auto-activated.
+2026-05-04 00:13:31.240408: Typed text: def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+
+num = 10
+print(f"The {num}th Fibonacci number is {fibonacci(num)}")
+2026-05-04 00:13:33.249391: Controller auto-deactivated.
+2026-05-04 01:00:16.919438: Controller auto-activated.
+2026-05-04 01:00:20.238078: Typed text: print("Hello, Myra's user! This is a simple Python script.")
+2026-05-04 01:00:22.239979: Controller auto-deactivated.
+2026-05-04 01:00:22.658984: Controller auto-activated.
+2026-05-04 01:00:24.660849: Controller auto-deactivated.
+2026-05-04 01:00:26.368103: Controller auto-activated.
+2026-05-04 01:00:26.672027: Pressed hotkey: ctrl + s
+2026-05-04 01:00:28.676118: Controller auto-deactivated.
+2026-05-04 01:01:32.656266: Controller auto-activated.
+2026-05-04 01:01:32.967089: Pressed hotkey: ctrl + n
+2026-05-04 01:01:34.968916: Controller auto-deactivated.
+2026-05-04 01:01:35.613060: Controller auto-activated.
+2026-05-04 01:01:42.857690: Typed text: def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+print(f"Factorial of 5 is: {factorial(5)}")
+2026-05-04 01:01:44.858659: Controller auto-deactivated.
+2026-05-04 01:01:45.322710: Controller auto-activated.
+2026-05-04 01:01:45.626659: Pressed hotkey: ctrl + s
+2026-05-04 01:01:47.634772: Controller auto-deactivated.
+2026-05-04 01:03:27.025863: Controller auto-activated.
+2026-05-04 01:03:27.341043: Pressed hotkey: ctrl + n
+2026-05-04 01:03:29.347300: Controller auto-deactivated.
+2026-05-04 01:03:30.098504: Controller auto-activated.
+2026-05-04 01:03:36.415104: Typed text: def greet(name):
+    return f"Hello, {name}! Myra executed this code."
+
+user_name = "Subham"
+print(greet(user_name))
+2026-05-04 01:03:38.418709: Controller auto-deactivated.
+2026-05-04 01:03:38.904927: Controller auto-activated.
+2026-05-04 01:03:39.214247: Pressed hotkey: ctrl + s
+2026-05-04 01:03:41.216270: Controller auto-deactivated.
+2026-05-04 01:04:46.054584: Controller auto-activated.
+2026-05-04 01:04:54.553034: Typed text: def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+num = 5
+print(f"The factorial of {num} is: {factorial(num)}")
+2026-05-04 01:04:56.554754: Controller auto-deactivated.
+2026-05-04 01:05:55.727503: Controller auto-activated.
+2026-05-04 01:05:57.728745: Controller auto-deactivated.
+2026-05-04 01:05:59.608080: Controller auto-activated.
+2026-05-04 01:05:59.918734: Pressed hotkey: Ctrl + n
+2026-05-04 01:06:01.922618: Controller auto-deactivated.
+2026-05-04 01:06:04.267883: Controller auto-activated.
+2026-05-04 01:06:12.676360: Typed text: def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+num = 5
+print(f"The factorial of {num} is: {factorial(num)}")
+2026-05-04 01:06:14.680561: Controller auto-deactivated.
+2026-05-04 01:07:58.473305: Controller auto-activated.
+2026-05-04 01:07:58.779314: Pressed hotkey: Ctrl + s
+2026-05-04 01:08:00.788274: Controller auto-deactivated.
+2026-05-04 01:11:51.559634: Controller auto-activated.
+2026-05-04 01:11:53.571562: Controller auto-deactivated.
+2026-05-04 01:11:58.067317: Controller auto-activated.
+2026-05-04 01:11:58.375049: Pressed hotkey: ctrl + n
+2026-05-04 01:12:00.380327: Controller auto-deactivated.
+2026-05-04 01:12:01.379821: Controller auto-activated.
+2026-05-04 01:12:01.687202: Pressed hotkey: ctrl + s
+2026-05-04 01:12:03.690859: Controller auto-deactivated.
+2026-05-04 01:12:04.614474: Controller auto-activated.
+2026-05-04 01:12:05.275746: Typed text: factorial.py
+2026-05-04 01:12:07.285696: Controller auto-deactivated.
+2026-05-04 01:12:08.523403: Controller auto-activated.
+2026-05-04 01:12:08.725534: Pressed key: enter
+2026-05-04 01:12:10.728629: Controller auto-deactivated.
+2026-05-04 01:12:12.143922: Controller auto-activated.
+2026-05-04 01:12:13.079431: Typed text: def factorial(n):
+2026-05-04 01:12:15.084778: Controller auto-deactivated.
+2026-05-04 01:12:16.598134: Controller auto-activated.
+2026-05-04 01:12:16.801490: Pressed key: enter
+2026-05-04 01:12:18.809928: Controller auto-deactivated.
+2026-05-04 01:12:19.894589: Controller auto-activated.
+2026-05-04 01:12:20.200798: Pressed hotkey: tab
+2026-05-04 01:12:22.204860: Controller auto-deactivated.
+2026-05-04 01:12:23.438838: Controller auto-activated.
+2026-05-04 01:12:23.991042: Typed text: if n == 0:
+2026-05-04 01:12:25.994171: Controller auto-deactivated.
+2026-05-04 01:12:27.089953: Controller auto-activated.
+2026-05-04 01:12:27.294277: Pressed key: enter
+2026-05-04 01:12:29.300768: Controller auto-deactivated.
+2026-05-04 01:12:30.676768: Controller auto-activated.
+2026-05-04 01:12:30.981345: Pressed hotkey: tab
+2026-05-04 01:12:32.983534: Controller auto-deactivated.
+2026-05-04 01:12:34.210825: Controller auto-activated.
+2026-05-04 01:12:34.652498: Typed text: return 1
+2026-05-04 01:12:36.655352: Controller auto-deactivated.
+2026-05-04 01:12:38.011036: Controller auto-activated.
+2026-05-04 01:12:38.213340: Pressed key: enter
+2026-05-04 01:12:40.216568: Controller auto-deactivated.
+2026-05-04 01:12:41.304776: Controller auto-activated.
+2026-05-04 01:12:41.510096: Pressed key: backspace
+2026-05-04 01:12:43.518039: Controller auto-deactivated.
+2026-05-04 01:12:44.787829: Controller auto-activated.
+2026-05-04 01:12:45.073168: Typed text: else:
+2026-05-04 01:12:47.080587: Controller auto-deactivated.
+2026-05-04 01:12:48.012692: Controller auto-activated.
+2026-05-04 01:12:48.220852: Pressed key: enter
+2026-05-04 01:12:50.224286: Controller auto-deactivated.
+2026-05-04 01:12:51.450511: Controller auto-activated.
+2026-05-04 01:12:51.754413: Pressed hotkey: tab
+2026-05-04 01:12:53.763887: Controller auto-deactivated.
+2026-05-04 01:12:54.936635: Controller auto-activated.
+2026-05-04 01:12:56.455659: Typed text: return n * factorial(n - 1)
+2026-05-04 01:12:58.459064: Controller auto-deactivated.
+2026-05-04 01:12:59.687025: Controller auto-activated.
+2026-05-04 01:12:59.891081: Pressed key: enter
+2026-05-04 01:13:01.894355: Controller auto-deactivated.
+2026-05-04 01:13:02.741108: Controller auto-activated.
+2026-05-04 01:13:02.944313: Pressed key: backspace
+2026-05-04 01:13:04.945281: Controller auto-deactivated.
+2026-05-04 01:13:06.276005: Controller auto-activated.
+2026-05-04 01:13:06.484144: Pressed key: backspace
+2026-05-04 01:13:08.486979: Controller auto-deactivated.
+2026-05-04 01:13:09.775449: Controller auto-activated.
+2026-05-04 01:13:10.158481: Typed text: num = 5
+2026-05-04 01:13:12.166050: Controller auto-deactivated.
+2026-05-04 01:13:13.527601: Controller auto-activated.
+2026-05-04 01:13:13.730855: Pressed key: enter
+2026-05-04 01:13:15.734346: Controller auto-deactivated.
+2026-05-04 01:18:06.634471: Controller auto-activated.
+2026-05-04 01:18:07.959216: Typed text: public class Fibonacci {
+2026-05-04 01:18:09.965685: Controller auto-deactivated.
+2026-05-04 01:18:11.253857: Controller auto-activated.
+2026-05-04 01:18:11.461643: Pressed key: enter
+2026-05-04 01:18:13.471021: Controller auto-deactivated.
+2026-05-04 01:18:14.640946: Controller auto-activated.
+2026-05-04 01:18:14.948556: Pressed hotkey: tab
+2026-05-04 01:18:16.955434: Controller auto-deactivated.
+2026-05-04 01:18:18.058531: Controller auto-activated.
+2026-05-04 01:18:20.282851: Typed text: public static void main(String[] args) {
+2026-05-04 01:18:22.290263: Controller auto-deactivated.
+2026-05-04 01:18:23.266945: Controller auto-activated.
+2026-05-04 01:18:23.471898: Pressed key: enter
+2026-05-04 01:18:25.475010: Controller auto-deactivated.
+2026-05-04 01:18:26.671059: Controller auto-activated.
+2026-05-04 01:18:26.975348: Pressed hotkey: tab
+2026-05-04 01:18:28.978603: Controller auto-deactivated.
+2026-05-04 01:18:29.803986: Controller auto-activated.
+2026-05-04 01:18:30.106838: Pressed hotkey: tab
+2026-05-04 01:18:32.109554: Controller auto-deactivated.
+2026-05-04 01:18:33.232303: Controller auto-activated.
+2026-05-04 01:18:33.856913: Typed text: int n = 10;
+2026-05-04 01:18:35.865527: Controller auto-deactivated.
+2026-05-04 01:18:37.532072: Controller auto-activated.
+2026-05-04 01:18:37.739474: Pressed key: enter
+2026-05-04 01:18:39.745957: Controller auto-deactivated.
+2026-05-04 01:18:40.931280: Controller auto-activated.
+2026-05-04 01:18:41.241264: Pressed hotkey: tab
+2026-05-04 01:18:43.252841: Controller auto-deactivated.
+2026-05-04 01:18:44.088675: Controller auto-activated.
+2026-05-04 01:18:44.400856: Pressed hotkey: tab
+2026-05-04 01:18:46.402245: Controller auto-deactivated.
+2026-05-04 01:18:47.687096: Controller auto-activated.
+2026-05-04 01:18:49.607611: Typed text: int firstTerm = 0, secondTerm = 1;
+2026-05-04 01:18:51.610479: Controller auto-deactivated.
+2026-05-04 01:18:52.788846: Controller auto-activated.
+2026-05-04 01:18:52.995742: Pressed key: enter
+2026-05-04 01:18:54.997656: Controller auto-deactivated.
+2026-05-04 01:18:56.054662: Controller auto-activated.
+2026-05-04 01:18:56.361677: Pressed hotkey: tab
+2026-05-04 01:18:58.363629: Controller auto-deactivated.
+2026-05-04 01:18:59.750650: Controller auto-activated.
+2026-05-04 01:19:00.061746: Pressed hotkey: tab
+2026-05-04 01:19:02.063459: Controller auto-deactivated.
+2026-05-04 01:19:03.315626: Controller auto-activated.
+2026-05-04 01:19:06.792552: Typed text: System.out.println("Fibonacci Series up to " + n + " terms:");
+2026-05-04 01:19:08.795583: Controller auto-deactivated.
+2026-05-04 01:19:09.858220: Controller auto-activated.
+2026-05-04 01:19:10.061458: Pressed key: enter
+2026-05-04 01:19:12.064425: Controller auto-deactivated.
+2026-05-04 01:19:13.295978: Controller auto-activated.
+2026-05-04 01:19:13.608281: Pressed hotkey: tab
+2026-05-04 01:19:15.611101: Controller auto-deactivated.
+2026-05-04 01:19:16.967628: Controller auto-activated.
+2026-05-04 01:19:17.273338: Pressed hotkey: tab
+2026-05-04 01:19:19.275382: Controller auto-deactivated.
+2026-05-04 01:19:20.560459: Controller auto-activated.
+2026-05-04 01:19:22.232087: Typed text: for (int i = 1; i <= n; ++i) {
+2026-05-04 01:19:24.235148: Controller auto-deactivated.
+2026-05-04 01:19:25.378054: Controller auto-activated.
+2026-05-04 01:19:25.580581: Pressed key: enter
+2026-05-04 01:19:27.582359: Controller auto-deactivated.
+2026-05-04 01:19:28.948936: Controller auto-activated.
+2026-05-04 01:19:29.263310: Pressed hotkey: tab
+2026-05-04 01:19:31.270977: Controller auto-deactivated.
+2026-05-04 01:22:08.293658: Controller auto-activated.
+2026-05-04 01:22:08.595104: Pressed hotkey: tab
+2026-05-04 01:22:10.603025: Controller auto-deactivated.
+2026-05-04 01:22:11.340730: Controller auto-activated.
+2026-05-04 01:22:11.644405: Pressed hotkey: tab
+2026-05-04 01:22:13.651157: Controller auto-deactivated.
+2026-05-04 01:22:14.809981: Controller auto-activated.
+2026-05-04 01:22:15.112544: Pressed hotkey: tab
+2026-05-04 01:22:17.115859: Controller auto-deactivated.
+2026-05-04 01:22:17.936673: Controller auto-activated.
+2026-05-04 01:22:19.874667: Typed text: System.out.print(firstTerm + ", ");
+2026-05-04 01:22:21.878005: Controller auto-deactivated.
+2026-05-04 01:22:22.261303: Controller auto-activated.
+2026-05-04 01:22:22.473178: Pressed key: enter
+2026-05-04 01:22:24.474697: Controller auto-deactivated.
+2026-05-04 01:22:24.926091: Controller auto-activated.
+2026-05-04 01:22:25.239083: Pressed hotkey: tab
+2026-05-04 01:22:27.241025: Controller auto-deactivated.
+2026-05-04 01:22:27.632461: Controller auto-activated.
+2026-05-04 01:22:27.937563: Pressed hotkey: tab
+2026-05-04 01:22:29.942328: Controller auto-deactivated.
+2026-05-04 01:22:30.557514: Controller auto-activated.
+2026-05-04 01:22:30.860695: Pressed hotkey: tab
+2026-05-04 01:22:32.866801: Controller auto-deactivated.
+2026-05-04 01:22:33.716586: Controller auto-activated.
+2026-05-04 01:22:35.874563: Typed text: int nextTerm = firstTerm + secondTerm;
+2026-05-04 01:22:37.877500: Controller auto-deactivated.
+2026-05-04 01:22:38.356694: Controller auto-activated.
+2026-05-04 01:22:38.562692: Pressed key: enter
+2026-05-04 01:22:40.564641: Controller auto-deactivated.
+2026-05-04 01:22:41.223129: Controller auto-activated.
+2026-05-04 01:22:41.535031: Pressed hotkey: tab
+2026-05-04 01:22:43.542994: Controller auto-deactivated.
+2026-05-04 01:22:44.088877: Controller auto-activated.
+2026-05-04 01:22:44.393261: Pressed hotkey: tab
+2026-05-04 01:22:46.400473: Controller auto-deactivated.
+2026-05-04 01:22:46.859329: Controller auto-activated.
+2026-05-04 01:22:47.166298: Pressed hotkey: tab
+2026-05-04 01:22:49.167929: Controller auto-deactivated.
+2026-05-04 01:22:49.921063: Controller auto-activated.
+2026-05-04 01:22:51.206928: Typed text: firstTerm = secondTerm;
+2026-05-04 01:22:53.210317: Controller auto-deactivated.
+2026-05-04 01:22:53.628417: Controller auto-activated.
+2026-05-04 01:22:53.836498: Pressed key: enter
+2026-05-04 01:22:55.839109: Controller auto-deactivated.
+2026-05-04 01:22:56.297061: Controller auto-activated.
+2026-05-04 01:22:56.603424: Pressed hotkey: tab
+2026-05-04 01:22:58.607925: Controller auto-deactivated.
+2026-05-04 01:22:59.355801: Controller auto-activated.
+2026-05-04 01:22:59.673176: Pressed hotkey: tab
+2026-05-04 01:23:01.674768: Controller auto-deactivated.
+2026-05-04 16:33:13.728976: Controller auto-activated.
+2026-05-04 16:33:20.584722: Typed text: Tom Cruise is a quintessential Hollywood superstar, known for his charismatic performances and unwavering dedication.
+2026-05-04 16:33:22.591545: Controller auto-deactivated.
+2026-05-04 16:33:24.463590: Controller auto-activated.
+2026-05-04 16:33:24.665570: Pressed key: enter
+2026-05-04 16:33:26.674567: Controller auto-deactivated.
+2026-05-04 16:33:29.449510: Controller auto-activated.
+2026-05-04 16:33:38.477050: Typed text: Born Thomas Cruise Mapother IV, he rose to international fame with iconic roles in films like "Top Gun," the "Mission: Impossible" series, and "Rain Man."
+2026-05-04 16:33:40.482178: Controller auto-deactivated.
+2026-05-04 16:33:42.529911: Controller auto-activated.
+2026-05-04 16:33:42.734797: Pressed key: enter
+2026-05-04 16:33:44.748615: Controller auto-deactivated.
+2026-05-04 16:33:48.037920: Controller auto-activated.
+2026-05-04 16:33:56.876894: Typed text: Cruise is renowned for his commitment to practical stunts, often performing dangerous sequences himself, which underscores his passion for filmmaking.
+2026-05-04 16:33:58.887152: Controller auto-deactivated.
+2026-05-05 13:44:05.681654: Controller auto-activated.
+2026-05-05 13:44:21.889553: Typed text: MS Dhoni is a legendary Indian cricketer and former captain. Known for his calm demeanor, tactical brilliance, and exceptional finishing skills, he led India to multiple victories, including the 2007 T20 World Cup and the 2011 ODI World Cup. He is revered as one of India's greatest captains.
+2026-05-05 13:44:23.897196: Controller auto-deactivated.
+2026-05-05 13:44:25.647517: Controller auto-activated.
+2026-05-05 13:44:25.852910: Pressed key: enter
+2026-05-05 13:44:27.854740: Controller auto-deactivated.

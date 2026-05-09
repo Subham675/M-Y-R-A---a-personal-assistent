@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myra — 3D Visualizer</title>
+    <meta name="description" content="Myra — A clean, beautiful AI interface with a dynamic 3D visualizer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 3D Background / Centerpiece -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- 2D Audio Waveform Visualization -->
+    <canvas id="waveform-canvas"></canvas>
+
+    <!-- Minimal UI Overlay -->
+    <div id="ui-layer">
+
+        <div class="top-nav">
+            <div class="top-nav-left">
+                <div class="status-indicator-minimal">
+                    <span class="status-dot"></span>
+                    <span class="status-text" id="status-text">Ready</span>
+                </div>
+            </div>
+            <div class="logo-premium">
+                <div class="meet-text">MEET</div>
+                <div class="myra-text">M.Y.R.A</div>
+            </div>
+            <div class="top-nav-right"></div>
+        </div>
+
+        <div class="bottom-bar">
+            <!-- Hidden chat messages div so app.js doesn't break -->
+            <div id="chat-messages" style="display: none;"></div>
+
+            <div class="voice-only-wrapper">
+                <button id="voice-btn" class="icon-btn voice-btn-large" title="Voice Input">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="22"></line>
+                    </svg>
+                </button>
+
+                <!-- Voice Indicator (Hidden by default) -->
+                <div id="voice-indicator" class="voice-indicator" style="display: none;">
+                    <div class="recording-dot"></div>
+                    <span id="voice-time" class="voice-time">0:00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
